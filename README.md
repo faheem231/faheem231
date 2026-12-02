@@ -1,168 +1,165 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# Mohammed Faheem
+# Hi 👋, I'm Mohammed Faheem
 
-### AI & Machine Learning Student | Python Developer | Aspiring AI Engineer
+### AI & Machine Learning Student • Python Developer • Data Science Enthusiast
 
-Building intelligent applications, exploring data, and turning ideas into practical solutions.
+Building practical AI applications and improving my skills through real-world projects.
 
-\<p>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=faheem231\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-\</p>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-\<p>
-&#x20; \<a href="[https://github.com/faheem231](https://github.com/faheem231)">GitHub\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/mohammed-faheem-01473b370/](https://www.linkedin.com/in/mohammed-faheem-01473b370/)">LinkedIn\</a> •
-&#x20; \<a href="[https://portfolio-lyart-ten-72.vercel.app/](https://portfolio-lyart-ten-72.vercel.app/)">Portfolio\</a>
-\</p>
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🎓 AI & Machine Learning undergraduate at Atria Institute of Technology.
-- 🐍 Developing strong foundations in Python programming.
-- 📊 Exploring Data Science, Data Analysis, and statistical concepts.
-- 🤖 Interested in Machine Learning, Deep Learning, NLP, and Generative AI.
-- 💡 Passionate about building practical AI-powered applications.
-- 🚀 Focused on turning technical knowledge into real-world solutions.
-- 🎯 Aspiring AI/ML Engineer.
-
----
-
-## 🛠️ Tech Stack
-
-**Programming Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" alt="Programming Languages"/>
-\</p>
-
-**Libraries & Frameworks**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow](https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow)" alt="Libraries and Frameworks"/> \</p>
-
-**Web Development**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" alt="Web Development"/> \</p>
-
-**Developer Tools**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" alt="Developer Tools"/> \</p>
+- 🎓 B.Tech student in Artificial Intelligence & Machine Learning
+- 🐍 Currently mastering Python
+- 📊 Learning Data Analysis with NumPy & Pandas
+- 🤖 Interested in AI, Machine Learning and NLP
+- 🌱 Building projects instead of just following tutorials
+- 🎯 Goal: Become an AI/ML Engineer
 
 ---
 
-## 📚 Currently Learning
+# 🛠 Tech Stack
 
-- Python Programming and Advanced Concepts
-- NumPy and Pandas
-- Data Analysis and Exploratory Data Analysis
-- Statistics for Machine Learning
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,sql" />
+</p>
+
+### Libraries & Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,sklearn,tensorflow" />
+</p>
+
+**Also Learning**
+
+- NumPy
+- Pandas
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+# 📚 Currently Learning
+
+- Python Programming
+- NumPy
+- Pandas
+- Data Analysis
 - Machine Learning Fundamentals
-- Model Training and Evaluation
-- AI Application Development
+- Git & GitHub Best Practices
 
 ---
 
-## 🚀 Featured Projects
+# ⭐ Featured Projects
 
-### 🤖 ResumeAI — AI-Powered Resume Analyzer
+## 🤖 ResumeAI
 
-An AI-powered resume analysis platform designed to help candidates evaluate and improve their resumes.
+AI-powered Resume Analyzer that:
 
-**Key Features**
-
-- Resume information extraction.
-- ATS-style resume evaluation.
-- Skills and keyword analysis.
-- Identification of missing skills.
-- Resume improvement suggestions.
-
-**Technologies:** Python • Flask • NLP • HTML • CSS • JavaScript
-
-[View Repository →](https://github.com/faheem231/ResumeAi)
-
-### 🌐 Personal Developer Portfolio
-
-A personal portfolio showcasing my technical journey, projects, skills, and development work.
-
-**Highlights**
-
-- Interactive project showcase.
-- Modern dark-themed interface.
-- Animated visual elements.
-- Responsive web design.
-
-**Technologies:** React • JavaScript • HTML • CSS
-
-[Visit Live Portfolio →](https://portfolio-lyart-ten-72.vercel.app/)
-
-### 📊 Data Science & Python Projects
-
-Practical implementations to strengthen programming and analytical skills.
-
-**Focus Areas**
-
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- NumPy and Pandas implementations.
-- Statistical analysis.
-- Python automation.
+- Extracts resume information
+- Performs ATS-style analysis
+- Suggests improvements
+- Uses NLP techniques for resume evaluation
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 Data Analysis Projects
 
-\<div align="center">
+A collection of real-world datasets explored using:
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=faheem231&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=faheem231\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-\<br/>\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=faheem231&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faheem231\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-\</div>
+- NumPy
+- Pandas
+- Data Cleaning
+- Data Visualization
 
 ---
 
-## 🎯 Goals & Roadmap
+## 🐍 Python Practice
 
-- Strengthen Python programming skills.
-- Develop practical Data Science expertise.
-- Build a strong Machine Learning foundation.
-- Explore Deep Learning, NLP, and Generative AI.
-- Build and deploy real-world AI applications.
-- Contribute to open-source projects.
-- Pursue AI/ML internship opportunities.
+A repository containing:
+
+- Python fundamentals
+- Mini Projects
+- Problem Solving
+- Automation Scripts
 
 ---
 
-## 🤝 Let's Connect
+# 📈 GitHub Statistics
 
-\<div align="center">
+<p align="center">
 
-\<a href="[https://github.com/faheem231](https://github.com/faheem231)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=faheem231&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-\<a href="[https://www.linkedin.com/in/mohammed-faheem-01473b370/](https://www.linkedin.com/in/mohammed-faheem-01473b370/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<a href="[https://portfolio-lyart-ten-72.vercel.app/](https://portfolio-lyart-ten-72.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-\</a>
+</p>
 
-\<br/>\<br/>
+<p align="center">
 
-### 💡 Learn. Build. Experiment. Innovate.
+<img src="https://streak-stats.demolab.com?user=faheem231&theme=tokyonight&hide_border=true" />
 
-*Building today for the intelligent technologies of tomorrow.*
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+[![Faheem's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=faheem231&theme=tokyo-night)](https://github.com/faheem231)
+
+---
+
+# 🎯 2026 Goals
+
+- ✅ Master Python
+- ✅ Complete NumPy & Pandas
+- ✅ Build 10+ High Quality Projects
+- ✅ Learn Machine Learning
+- ✅ Contribute to Open Source
+- ✅ Land an AI/ML Internship
+
+---
+
+# 📫 Connect With Me
+
+<p>
+
+<a href="https://github.com/faheem231">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="https://YOUR-PORTFOLIO.com">
+🌐 Portfolio
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💡 "Learning by building. Improving every day."
 
 ⭐ Thanks for visiting my profile!
 
-\</div>
+</div>
+
+
+current but i want more enhanced
