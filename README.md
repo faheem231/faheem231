@@ -1,162 +1,150 @@
-<div align="center">
+ <div align="center">
 
-# Hi 👋, I'm Mohammed Faheem
+# Mohammed Faheem
 
-### AI & Machine Learning Student • Python Developer • Data Science Enthusiast
+### AI & Machine Learning Student | Python Developer | Aspiring AI Engineer
 
-Building practical AI applications and improving my skills through real-world projects.
+Building intelligent applications, exploring data, and turning ideas into practical solutions.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
+[GitHub](https://github.com/faheem231) • [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) • [Portfolio](https://YOUR-PORTFOLIO.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech student in Artificial Intelligence & Machine Learning
-- 🐍 Currently mastering Python
-- 📊 Learning Data Analysis with NumPy & Pandas
-- 🤖 Interested in AI, Machine Learning and NLP
-- 🌱 Building projects instead of just following tutorials
-- 🎯 Goal: Become an AI/ML Engineer
+- 🎓 AI & Machine Learning undergraduate at Atria Institute of Technology.
+- 🐍 Developing strong foundations in Python programming.
+- 📊 Exploring data analysis, data manipulation, and statistical concepts.
+- 🤖 Interested in Machine Learning, Deep Learning, NLP, and AI applications.
+- 🛠️ Building practical projects to apply what I learn.
+- 🎯 Focused on becoming an AI/ML Engineer and developing real-world intelligent systems.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+**Programming Languages**
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,sql" />
 </p>
 
-### Libraries & Frameworks
+**Libraries & Frameworks**
 
 <p>
-<img src="https://skillicons.dev/icons?i=flask,sklearn,tensorflow" />
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,flask,tensorflow" />
 </p>
 
-**Also Learning**
-
-- NumPy
-- Pandas
-
-### Tools
+**Development Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,react,html,css" />
 </p>
 
 ---
 
-# 📚 Currently Learning
+## 📚 Current Focus
 
 - Python Programming
-- NumPy
-- Pandas
-- Data Analysis
+- NumPy & Pandas
+- Data Analysis and Visualization
+- Statistics for Machine Learning
 - Machine Learning Fundamentals
-- Git & GitHub Best Practices
+- Building AI-powered applications
 
 ---
 
-# ⭐ Featured Projects
+## 🚀 Featured Projects
 
-## 🤖 ResumeAI
+### 🤖 ResumeAI — AI-Powered Resume Analyzer
 
-AI-powered Resume Analyzer that:
+An intelligent resume analysis platform designed to help candidates understand and improve their resumes.
 
-- Extracts resume information
-- Performs ATS-style analysis
-- Suggests improvements
-- Uses NLP techniques for resume evaluation
+**Key Features**
+- Resume information extraction.
+- ATS-style resume evaluation.
+- Skills and keyword analysis.
+- Identification of missing skills.
+- Resume improvement suggestions.
+
+**Tech:** Python • Flask • NLP • HTML • CSS • JavaScript
+
+[View Repository](https://github.com/faheem231/ResumeAi)
+
+### 📊 Data Analysis Projects
+
+Practical explorations of datasets using Python and data analysis libraries.
+
+**Focus Areas**
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Data manipulation.
+- Statistical analysis.
+- Data visualization.
+
+### 🐍 Python Projects
+
+A collection of Python experiments, mini-projects, automation scripts, and programming implementations.
 
 ---
 
-## 📊 Data Analysis Projects
+## 📈 GitHub Statistics
 
-A collection of real-world datasets explored using:
-
-- NumPy
-- Pandas
-- Data Cleaning
-- Data Visualization
-
----
-
-## 🐍 Python Practice
-
-A repository containing:
-
-- Python fundamentals
-- Mini Projects
-- Problem Solving
-- Automation Scripts
-
----
-
-# 📈 GitHub Statistics
-
-<p align="center">
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=faheem231&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231&layout=compact&theme=tokyonight&hide_border=true" />
 
-</p>
-
-<p align="center">
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=faheem231&theme=tokyonight&hide_border=true" />
 
-</p>
+</div>
 
 ---
 
-# 📈 Contribution Graph
+## 🌐 Contribution Activity
 
-[![Faheem's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=faheem231&theme=tokyo-night)](https://github.com/faheem231)
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Master Python
-- ✅ Complete NumPy & Pandas
-- ✅ Build 10+ High Quality Projects
-- ✅ Learn Machine Learning
-- ✅ Contribute to Open Source
-- ✅ Land an AI/ML Internship
+[![Faheem's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=faheem231&theme=tokyo-night)](https://github.com/faheem231)
 
 ---
 
-# 📫 Connect With Me
+## 🎯 2026–2027 Objectives
+
+- Strengthen Python and programming fundamentals.
+- Develop practical data analysis skills.
+- Build a strong foundation in Machine Learning.
+- Explore Deep Learning and NLP.
+- Develop and deploy real-world AI applications.
+- Contribute to meaningful open-source projects.
+- Pursue AI/ML internship opportunities.
+
+---
+
+## 🤝 Connect With Me
 
 <p>
-
 <a href="https://github.com/faheem231">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
-
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-
-<a href="https://YOUR-PORTFOLIO.com">
-🌐 Portfolio
-</a>
-
 </p>
+
+📧 Open to connecting with developers, AI enthusiasts, and people building interesting technology.
 
 ---
 
 <div align="center">
 
-### 💡 "Learning by building. Improving every day."
+### "Learn continuously. Build intelligently. Innovate relentlessly."
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my GitHub profile!
 
 </div>
