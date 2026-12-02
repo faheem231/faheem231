@@ -6,17 +6,15 @@
 
 Building intelligent applications, exploring data, and turning ideas into practical solutions.
 
-\<br/>
+\<p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=faheem231\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+\</p>
 
-\<a href="[https://github.com/faheem231](https://github.com/faheem231)">
-\<img src="[https://komarev.com/ghpvc/?username=faheem231&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=faheem231\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-\</a>
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/faheem231](https://github.com/faheem231)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/in/mohammed-faheem-01473b370/](https://www.linkedin.com/in/mohammed-faheem-01473b370/)">LinkedIn\</a> •
-\<a href="[https://portfolio-lyart-ten-72.vercel.app/](https://portfolio-lyart-ten-72.vercel.app/)">Portfolio\</a>
+\<p>
+&#x20; \<a href="[https://github.com/faheem231](https://github.com/faheem231)">GitHub\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/mohammed-faheem-01473b370/](https://www.linkedin.com/in/mohammed-faheem-01473b370/)">LinkedIn\</a> •
+&#x20; \<a href="[https://portfolio-lyart-ten-72.vercel.app/](https://portfolio-lyart-ten-72.vercel.app/)">Portfolio\</a>
+\</p>
 
 \</div>
 
@@ -30,40 +28,38 @@ Building intelligent applications, exploring data, and turning ideas into practi
 - 🤖 Interested in Machine Learning, Deep Learning, NLP, and Generative AI.
 - 💡 Passionate about building practical AI-powered applications.
 - 🚀 Focused on turning technical knowledge into real-world solutions.
-- 🎯 Long-term goal: Become an AI/ML Engineer and build impactful intelligent systems.
+- 🎯 Aspiring AI/ML Engineer.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" alt="Programming Languages"/>
 \</p>
 
-### Libraries & Frameworks
+**Libraries & Frameworks**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow](https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow](https://skillicons.dev/icons?i=numpy,pandas,flask,react,sklearn,tensorflow)" alt="Libraries and Frameworks"/> \</p>
 
-### Web Development
+**Web Development**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" alt="Web Development"/> \</p>
 
-### Developer Tools
+**Developer Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel](https://skillicons.dev/icons?i=git,github,vscode,vercel)" alt="Developer Tools"/> \</p>
 
 ---
 
 ## 📚 Currently Learning
 
-- Python Programming & Advanced Concepts
+- Python Programming and Advanced Concepts
 - NumPy and Pandas
 - Data Analysis and Exploratory Data Analysis
-- Statistics and Probability for Machine Learning
+- Statistics for Machine Learning
 - Machine Learning Fundamentals
 - Model Training and Evaluation
 - AI Application Development
@@ -105,7 +101,7 @@ A personal portfolio showcasing my technical journey, projects, skills, and deve
 
 ### 📊 Data Science & Python Projects
 
-Working on practical implementations to strengthen programming and analytical skills.
+Practical implementations to strengthen programming and analytical skills.
 
 **Focus Areas**
 
@@ -113,8 +109,7 @@ Working on practical implementations to strengthen programming and analytical sk
 - Exploratory Data Analysis.
 - NumPy and Pandas implementations.
 - Statistical analysis.
-- Python problem-solving.
-- Practical automation.
+- Python automation.
 
 ---
 
@@ -122,13 +117,13 @@ Working on practical implementations to strengthen programming and analytical sk
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=faheem231&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=faheem231\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=faheem231&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=faheem231\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faheem231\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
 
 \<br/>\<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=faheem231&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faheem231\&theme=tokyonight\&hide_border=true)" />
+\<img src="[https://streak-stats.demolab.com?user=faheem231&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faheem231\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
 \</div>
 
@@ -151,15 +146,15 @@ Working on practical implementations to strengthen programming and analytical sk
 \<div align="center">
 
 \<a href="[https://github.com/faheem231](https://github.com/faheem231)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
 \</a>
 
 \<a href="[https://www.linkedin.com/in/mohammed-faheem-01473b370/](https://www.linkedin.com/in/mohammed-faheem-01473b370/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
 \</a>
 
 \<a href="[https://portfolio-lyart-ten-72.vercel.app/](https://portfolio-lyart-ten-72.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
 \</a>
 
 \<br/>\<br/>
